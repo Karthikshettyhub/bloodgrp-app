@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: bloodgrp
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: BLOODGRP_MODEL
+        value: models/mobilenetv2.onnx

@@ -1,0 +1,22 @@
+{
+  "temperature": 1.0,
+  "retest_band": [
+    0.4,
+    0.6
+  ],
+  "meta": {
+    "best_epoch": 16,
+    "pretrained": true,
+    "seed": 42,
+    "trained_on": "cuda",
+    "n_train_crops": 312,
+    "n_val_crops": 88,
+    "synthetic": false,
+    "reagents": [
+      "A",
+      "B",
+      "AB",
+      "D"
+    ]
+  }
+}
